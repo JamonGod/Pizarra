@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Gothic 90s Paint</title>
+    <!-- Fuentes Góticas y Medievales -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Pirata+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="app-layout">
+        <!-- Barra Superior (Estilo Ventana Win95 pero Gótica) -->
+        <header class="top-bar stone-panel">
+            <div class="window-controls">
+                <button id="btn-clear" class="btn-win" title="Purgar">X</button>
+                <button id="btn-undo" class="btn-win" title="Deshacer">↶</button>
+            </div>
+            
+            <h1 class="app-title">Ars Diabolica</h1>
+            
+            <button id="btn-download" class="btn-win">
+                <span>Guardar</span>
+            </button>
+        </header>
+
+        <!-- Contenedor del Lienzo -->
+        <main class="canvas-container">
+            <canvas id="main-canvas"></canvas>
+        </main>
+
+        <!-- Panel Inferior (Controles tallados en piedra) -->
+        <footer class="bottom-panel stone-panel">
+            <fieldset class="tool-section win-inset">
+                <legend>Herramientas</legend>
+                <div class="btn-grid">
+                    <button id="btn-brush" class="btn-win active">Pincel</button>
+                    <button id="btn-eraser" class="btn-win">Borrador</button>
+                </div>
+            </fieldset>
+
+            <fieldset class="tool-section win-inset">
+                <legend>Grosor</legend>
+                <div class="slider-container">
+                    <input type="range" id="brush-slider" min="1" max="50" value="5">
+                </div>
+            </fieldset>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
